@@ -1,0 +1,11 @@
+/.agent/
+/.agents/
+/.runtime/
+/Build/
+/Preview/
+__pycache__/
+*.pyc
+.env
+.env.*
+Thumbs.db
+.DS_Store
